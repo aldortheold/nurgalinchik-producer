@@ -29,6 +29,25 @@ html, body {
     padding: 2vw 2.67vw;
 }
 
+footer {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    width: 86vw;
+    color: var(--dark-accent-3);
+    text-align: center;
+}
+
+footer a {
+    color: var(--dark-accent-3);
+    transition: all 0.2s ease;
+}
+
+footer a:hover {
+    color: var(--dark-accent-4);
+}
+
 .mobile-nav {
     display: none;
 }
@@ -206,6 +225,10 @@ html, body {
         display: flex;
         flex-direction: column;
         padding: 0;
+    }
+    footer {
+        position: relative;
+        margin: 20px 0 0;
     }
     .menu {
         display: none;
