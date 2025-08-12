@@ -54,7 +54,14 @@ function App() {
                     <Route path="/contact" element={<Contact setPage={setPage} />} />
                 </Routes>
             </div>
-            <footer>© Nurgali Ernist, 2025. Made by <a href="https://kwork.ru/user/aldortheold">Andrew Aldor</a></footer>
+            <footer style={
+                page === "/contact" ? {
+                    position: "absolute",
+                    bottom: "15px",
+                    left: "50%",
+                    transform: "translate(-50%, 0)",
+                } : {}
+            }>© Nurgali Ernist, 2025. Made by <a href="https://kwork.ru/user/aldortheold">Andrew Aldor</a></footer>
         </BrowserRouter>
     )
 }
