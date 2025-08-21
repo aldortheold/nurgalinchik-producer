@@ -28,7 +28,7 @@ function Contact({ setPage }) {
                         <SocialSvg social="Email" color="var(--link-hover-color)" />
                         Email
                     </a>
-                    <a href="">
+                    <a href="https://instagram.com/nurgalinchik">
                         <SocialSvg social="Instagram" color="var(--link-hover-color)" />
                         Instagram
                     </a>
